@@ -1,0 +1,4 @@
+*.sh linguist-vendored
+*.pl linguist-vendored
+*.pm linguist-vendored
+scripts/* linguist-vendored
